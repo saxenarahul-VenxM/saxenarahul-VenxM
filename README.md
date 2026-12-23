@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/26-rahulsaxena/26-rahulsaxena/main/assets/banner.png" width="100%" alt="Build for the web">
+  <img src="https://raw.githubusercontent.com/saxenarahul-VenxM/saxenarahul-VenxM/main/assets/banner.png" width="100%" alt="Build for the web">
 </p>
 
 <p align="left">
