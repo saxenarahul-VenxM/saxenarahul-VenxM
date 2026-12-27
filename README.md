@@ -29,7 +29,7 @@
 | **[Almanac](https://github.com/saxenarahul-VenxM/Almanac)** | Web app built with Next.js and TypeScript | Next.js · TypeScript | [Live](https://almanac-woad-ten.vercel.app) |
 | **[Talent Auction](https://github.com/saxenarahul-VenxM/Talent-auctionn)** | Browser-based talent auction game | HTML | [Live](https://saxenarahul-venxm.github.io/Talent-auctionn/) |
 | **[Sourav Tours & Travels](https://github.com/saxenarahul-VenxM/sourav-tours)** | Website, enquiry chatbot and staff dashboard for a travel business | CSS · HTML · Python | [Live](https://saxenarahul-venxm.github.io/sourav-tours-site/) |
-| **[Peer Risk Tool](https://github.com/saxenarahul-VenxM/peer-risk-tool)** | How risky is an Indian listed stock next to its peers? Streamlit dashboard | Python · Streamlit | [Repo](https://github.com/saxenarahul-VenxM/peer-risk-tool) |
+| **[Peer Risk Tool](https://github.com/saxenarahul-VenxM/peer-risk-tool)** | How risky is an Indian listed stock next to its peers? Streamlit dashboard | Python · Streamlit | [Live](https://peer-risk-tool.streamlit.app/) |
 
 ---
 
